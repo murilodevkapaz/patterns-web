@@ -1,4 +1,5 @@
 import { command } from "../pages/Behaviorial/command.js"
+import { iterator } from "../pages/Behaviorial/iterator.js"
 
 // Edit this file to add, remove, or reorganize menus and submenus.
 // Each item with `children` becomes an expandable group in the sidebar.
@@ -9,6 +10,7 @@ export const navigation = [
       {
         title: "Command Pattern",
         path: "/behaviorial/command",
+        path: "/behaviorial/iterator",
       },
     ],
   },
@@ -19,5 +21,6 @@ export const navigation = [
 const lessonContent = {};
 
 Object.assign(lessonContent, command);
+Object.assign(lessonContent, iterator);
 
 export { lessonContent };
