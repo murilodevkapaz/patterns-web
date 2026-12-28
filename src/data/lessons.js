@@ -10,6 +10,9 @@ export const navigation = [
       {
         title: "Command Pattern",
         path: "/behaviorial/command",
+      },
+      {
+        title: "Iterator Pattern",
         path: "/behaviorial/iterator",
       },
     ],
