@@ -12,8 +12,16 @@ export const iterator = {
         text: `The pattern typically involves these components: Client → Iterator → ConcreteIterator → Aggregate → ConcreteAggregate The aggregate creates an iterator. The client uses the iterator to visit elements one at a time.`,
       },
       {
+        heading: "UML",
+        image: "iterator.png",
+      },
+      {
         heading: "Use Cases",
-        text: `Common uses include: - Traversing a collection without exposing its internal structure - Providing multiple ways to traverse the same collection - Separating traversal logic from collection logic - Supporting a consistent way to visit elements in different collections`,
+        text: `Common uses include: 
+        - Traversing a collection without exposing its internal structure 
+        - Providing multiple ways to traverse the same collection 
+        - Separating traversal logic from collection logic 
+        - Supporting a consistent way to visit elements in different collections`,
       },
       {
         heading: "Implementation Steps",
