@@ -21,23 +21,83 @@ export const iterator = {
       },
       {
         heading: "Iterator Interface",
-        code: ` package com.designpatterns.behavioral.iterator; public interface Iterator<T> { boolean hasNext(); T next(); } `,
+        code: `package com.designpatterns.behavioral.iterator;
+
+public interface Iterator<T> {
+  boolean hasNext();
+  T next();
+}`,
       },
       {
         heading: "Aggregate Interface",
-        code: ` package com.designpatterns.behavioral.iterator; public interface Aggregate<T> { Iterator<T> createIterator(); } `,
+        code: `package com.designpatterns.behavioral.iterator;
+
+public interface Aggregate<T> {
+  Iterator<T> createIterator();
+}`,
       },
       {
         heading: "Concrete Iterator",
-        code: ` package com.designpatterns.behavioral.iterator; import java.util.NoSuchElementException; public class BookIterator implements Iterator<String> { private final String[] books; private int position = 0; public BookIterator(String[] books) { this.books = books; } @Override public boolean hasNext() { return position < books.length; } @Override public String next() { if (!hasNext()) { throw new NoSuchElementException("No more books."); } return books[position++]; } } `,
+        code: `package com.designpatterns.behavioral.iterator;
+
+import java.util.NoSuchElementException;
+
+public class BookIterator implements Iterator<String> {
+  private final String[] books;
+  private int position = 0;
+
+  public BookIterator(String[] books) {
+    this.books = books;
+  }
+
+  @Override
+  public boolean hasNext() {
+    return position < books.length;
+  }
+
+  @Override
+  public String next() {
+    if (!hasNext()) {
+      throw new NoSuchElementException("No more books.");
+    }
+
+    return books[position++];
+  }
+}`,
       },
       {
         heading: "Concrete Aggregate",
-        code: ` package com.designpatterns.behavioral.iterator; public class BookCollection implements Aggregate<String> { private final String[] books; public BookCollection(String[] books) { this.books = books; } @Override public Iterator<String> createIterator() { return new BookIterator(books); } } `,
+        code: `package com.designpatterns.behavioral.iterator;
+
+public class BookCollection implements Aggregate<String> {
+  private final String[] books;
+
+  public BookCollection(String[] books) {
+    this.books = books;
+  }
+
+  @Override
+  public Iterator<String> createIterator() {
+    return new BookIterator(books);
+  }
+}`,
       },
       {
         heading: "Client Implementation",
-        code: ` package com.designpatterns.behavioral.iterator; public class IteratorPatternDemo { public static void main(String[] args) { String[] books = { "Clean Code", "Effective Java", "Design Patterns" }; Aggregate<String> collection = new BookCollection(books); Iterator<String> iterator = collection.createIterator(); while (iterator.hasNext()) { System.out.println(iterator.next()); } } } `,
+        code: `package com.designpatterns.behavioral.iterator;
+
+public class IteratorPatternDemo {
+  public static void main(String[] args) {
+    String[] books = { "Clean Code", "Effective Java", "Design Patterns" };
+
+    Aggregate<String> collection = new BookCollection(books);
+    Iterator<String> iterator = collection.createIterator();
+
+    while (iterator.hasNext()) {
+      System.out.println(iterator.next());
+    }
+  }
+}`,
       },
     ],
   },
