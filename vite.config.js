@@ -7,3 +7,4 @@ export default defineConfig({
   // Para um repositório usuario.github.io, use '/'.
   base: '/patterns-web/',
 })
+

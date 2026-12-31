@@ -7,6 +7,9 @@ import { iterator } from "../pages/Behaviorial/iterator.js"
 import { abstractMethod } from "../pages/Creational/abstractMethod.js"
 import { abstractFactory } from "../pages/Creational/abstractFactory.js"
 
+// Structural
+import { composite } from "../pages/Structural/composite.js"
+
 // Edit this file to add, remove, or reorganize menus and submenus.
 // Each item with `children` becomes an expandable group in the sidebar.
 export const navigation = [
@@ -35,6 +38,15 @@ export const navigation = [
         path: "/creational/abstractFactory",
       },
     ],
+  },
+  {
+    title: "Structural",
+    children: [
+      {
+        title: "Composite Pattern",
+        path: "/structural/composite",
+      },
+    ],
   }
 ];
 
@@ -49,5 +61,7 @@ Object.assign(lessonContent, iterator);
 // creational
 Object.assign(lessonContent, abstractMethod);
 Object.assign(lessonContent, abstractFactory);
+
+Object.assign(lessonContent, composite);
 
 export { lessonContent };

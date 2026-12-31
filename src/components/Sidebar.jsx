@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { NavLink } from 'react-router-dom'
 import { navigation } from '../data/lessons.js'
+import javaIcon from "../assets/images/java-icon.png"
 
 export default function Sidebar({ onNavigate }) {
   const [open, setOpen] = useState(() => Object.fromEntries(navigation.map((section) => [section.title, true])))
@@ -8,7 +9,8 @@ export default function Sidebar({ onNavigate }) {
   return (
     <aside className="sidebar">
       <NavLink to="/" className="brand" onClick={onNavigate}>
-        <span className="brand-mark">J</span>
+        <img src={javaIcon} alt="Java" className="logo-image" />
+
         <span><strong>Java</strong><small>Study Notebook</small></span>
       </NavLink>
       <nav aria-label="Course content">
