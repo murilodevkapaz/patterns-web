@@ -5,6 +5,7 @@ import { iterator } from "../pages/Behaviorial/iterator.js"
 
 // Creational
 import { abstractMethod } from "../pages/Creational/abstractMethod.js"
+import { abstractFactory } from "../pages/Creational/abstractFactory.js"
 
 // Edit this file to add, remove, or reorganize menus and submenus.
 // Each item with `children` becomes an expandable group in the sidebar.
@@ -29,6 +30,10 @@ export const navigation = [
         title: "Abstract Method Pattern",
         path: "/creational/abstractMethod",
       },
+      {
+        title: "Abstract Factory Pattern",
+        path: "/creational/abstractFactory",
+      },
     ],
   }
 ];
@@ -43,5 +48,6 @@ Object.assign(lessonContent, iterator);
 
 // creational
 Object.assign(lessonContent, abstractMethod);
+Object.assign(lessonContent, abstractFactory);
 
 export { lessonContent };
