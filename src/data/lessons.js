@@ -6,6 +6,7 @@ import { iterator } from "../pages/Behaviorial/iterator.js"
 // Creational
 import { abstractMethod } from "../pages/Creational/abstractMethod.js"
 import { abstractFactory } from "../pages/Creational/abstractFactory.js"
+import { lazyInitialization } from "../pages/Creational/LazyInitialization.js"
 
 // Structural
 import { composite } from "../pages/Structural/composite.js"
@@ -38,6 +39,10 @@ export const navigation = [
         title: "Abstract Factory Pattern",
         path: "/creational/abstractFactory",
       },
+      {
+        title: "Lazy Initialization Pattern (Non-GoF)",
+        path: "/creational/lazyInitialization",
+      },
     ],
   },
   {
@@ -66,6 +71,7 @@ Object.assign(lessonContent, iterator);
 // creational
 Object.assign(lessonContent, abstractMethod);
 Object.assign(lessonContent, abstractFactory);
+Object.assign(lessonContent, lazyInitialization);
 
 // structural
 Object.assign(lessonContent, composite);
