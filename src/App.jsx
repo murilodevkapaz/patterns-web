@@ -4,6 +4,7 @@ import Sidebar from './components/Sidebar.jsx'
 import Home from './pages/Home.jsx'
 import Lesson from './pages/Lesson.jsx'
 
+
 export default function App() {
   const [menuOpen, setMenuOpen] = useState(false)
 

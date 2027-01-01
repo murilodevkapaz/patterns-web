@@ -9,6 +9,7 @@ import { abstractFactory } from "../pages/Creational/abstractFactory.js"
 
 // Structural
 import { composite } from "../pages/Structural/composite.js"
+import { decorator } from "../pages/Structural/decorator.js"
 
 // Edit this file to add, remove, or reorganize menus and submenus.
 // Each item with `children` becomes an expandable group in the sidebar.
@@ -46,6 +47,10 @@ export const navigation = [
         title: "Composite Pattern",
         path: "/structural/composite",
       },
+      {
+        title: "Decorator Pattern",
+        path: "/structural/decorator",
+      },
     ],
   }
 ];
@@ -62,6 +67,8 @@ Object.assign(lessonContent, iterator);
 Object.assign(lessonContent, abstractMethod);
 Object.assign(lessonContent, abstractFactory);
 
+// structural
 Object.assign(lessonContent, composite);
+Object.assign(lessonContent, decorator);
 
 export { lessonContent };

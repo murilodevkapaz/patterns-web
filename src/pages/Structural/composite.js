@@ -18,7 +18,7 @@ When to use:
         `,
       },
       {
-        heading: "UML",
+        heading: "Diagram",
         image: "composite.png"
       },
       {
