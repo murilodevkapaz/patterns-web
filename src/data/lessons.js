@@ -11,6 +11,7 @@ import { lazyInitialization } from "../pages/Creational/LazyInitialization.js"
 // Structural
 import { composite } from "../pages/Structural/composite.js"
 import { decorator } from "../pages/Structural/decorator.js"
+import { dao } from "../pages/Structural/dao.js"
 
 // Edit this file to add, remove, or reorganize menus and submenus.
 // Each item with `children` becomes an expandable group in the sidebar.
@@ -56,6 +57,10 @@ export const navigation = [
         title: "Decorator Pattern",
         path: "/structural/decorator",
       },
+      {
+        title: "DAO Pattern (Non-GoF)",
+        path: "/structural/dao",
+      }
     ],
   }
 ];
@@ -76,5 +81,6 @@ Object.assign(lessonContent, lazyInitialization);
 // structural
 Object.assign(lessonContent, composite);
 Object.assign(lessonContent, decorator);
+Object.assign(lessonContent, dao);
 
 export { lessonContent };
